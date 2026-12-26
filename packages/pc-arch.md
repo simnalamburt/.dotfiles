@@ -13,6 +13,7 @@ PC, WSL 2
 - mtr gnu-netcat
 - p7zip age
 - typst
+- openai-codex
 
 ### `rustup`
 - stable: rust-src rust-analyzer
