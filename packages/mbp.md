@@ -12,11 +12,16 @@ MacBook Pro (14-inch, M3 Max, Nov 2023)
 - age age-plugin-yubikey age-plugin-se
 - uv
 - filosottile/musl-cross/musl-cross
-- awscli
 - ffmpeg yt-dlp libavif
 - zizmor
 - elan-init typst typstyle
 - postgresql@18 mysql-client protobuf
+
+DevOps:
+
+- awscli
+- kubernetes-cli kubectx k9s helm
+- tailscale-app
 
 Casks:
 
