@@ -18,3 +18,4 @@ PC, WSL 2
 ### `rustup`
 - stable: rust-src rust-analyzer
 - cargo: cargo-outdated
+- target: x86_64-unknown-linux-musl aarch64-unknown-linux-musl x86_64-apple-darwin aarch64-apple-darwin
