@@ -50,13 +50,24 @@ committing to verify there are no problems.
   commit anyway.
 
 5. Draft commit message.
+
+Replace `<CO-AUTHOR TRAILER>` with one line based on the active assistant.
+
+- For ChatGPT, Codex, or another OpenAI model, use
+  `Co-authored-by: Codex <model name> <codex@openai.com>`.
+- For Claude or another Anthropic model, use
+  `Co-authored-by: Claude <model name> <noreply@anthropic.com>`.
+
+Use the current model name without repeating the Codex or Claude prefix.
+If the model name is unknown, omit it and keep the prefix and email.
+
 Format:
 ```text
 <TITLE>
 
 <BODY>
 
-Co-authored-by: Codex <LLM Name> <267193182+codex@users.noreply.github.com>
+<CO-AUTHOR TRAILER>
 ```
 Message rules:
 - Keep title on one line and under 72 chars when possible.
@@ -69,7 +80,7 @@ Message rules:
   relevant.
 - Avoid generic body text such as "update" or "fix stuff".
 
-Example:
+Example for Codex:
 ```text
 rtnetlink: add missing netlink_ns_capable() check for peer netns
 
@@ -100,7 +111,7 @@ References:
   https://example.com/blabla
   https://hyeon.me
 
-Co-authored-by: Codex GPT-6 Astra <267193182+codex@users.noreply.github.com>
+Co-authored-by: Codex GPT-6.3 Astra <codex@openai.com>
 ```
 
 6. Create the commit.
@@ -110,7 +121,7 @@ git commit -F - <<'EOF'
 
 <BODY>
 
-Co-authored-by: Codex <LLM Name> <267193182+codex@users.noreply.github.com>
+<CO-AUTHOR TRAILER>
 EOF
 ```
 
