@@ -11,7 +11,7 @@ PC, WSL 2
 &nbsp;
 
 - mtr gnu-netcat
-- p7zip age
+- p7zip rage
 - typst
 - openai-codex
 
