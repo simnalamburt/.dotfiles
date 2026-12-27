@@ -193,7 +193,11 @@ if (( $+commands[fzf] )); then
 fi
 
 # age
-if (( $+commands[age] )); then
+if (( $+commands[rage] )); then
+  alias age=rage
+  alias age-keygen=rage-keygen
+fi
+if (( $+commands[age] || $+aliases[age] )); then
   function encrypt() {
     age \
       -r age1yubikey1qwu0dn9wcu2e4v9wg96980kkw89rzm7uj4twdl52d3ckr6qegcv2juladcq \
