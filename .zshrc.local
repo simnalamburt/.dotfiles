@@ -83,3 +83,21 @@
 #if [[ ! -f "${SSH_AUTH_SOCK}" ]]; then
 #  . "${XDG_RUNTIME_DIR}/ssh-agent.env" > /dev/null
 #fi
+#
+## Report the Linux working directory to WezTerm for new WSL tabs and panes.
+#if [[ $TERM_PROGRAM == WezTerm && -n $WSL_DISTRO_NAME ]]; then
+#  autoload -Uz add-zsh-hook
+#  function wezterm_report_cwd() {
+#    emulate -L zsh
+#    local LC_ALL=C char encoded
+#    for char in ${(s::)PWD}; do
+#      if [[ $char == [a-zA-Z0-9/._~-] ]]; then
+#        encoded+=$char
+#      else
+#        printf -v encoded '%s%%%02X' "$encoded" "'$char"
+#      fi
+#    done
+#    printf '\e]7;file://%s%s\e\\' "$HOST" "$encoded"
+#  }
+#  add-zsh-hook precmd wezterm_report_cwd
+#fi
