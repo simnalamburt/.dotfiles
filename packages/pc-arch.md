@@ -15,6 +15,10 @@ PC, WSL 2
 - typst
 - openai-codex
 
+[simnalamburt/PKGBUILD](https://github.com/simnalamburt/PKGBUILD):
+
+- gitstatus-simnalamburt
+
 ### `rustup`
 - stable: rust-src rust-analyzer
 - cargo: cargo-outdated
