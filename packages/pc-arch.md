@@ -18,6 +18,7 @@ PC, WSL 2
 [simnalamburt/PKGBUILD](https://github.com/simnalamburt/PKGBUILD):
 
 - gitstatus-simnalamburt
+- uniqs
 
 ### `rustup`
 - stable: rust-src rust-analyzer
