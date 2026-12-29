@@ -37,13 +37,13 @@ Casks:
 - cyberduck
 - espanso
 - temurin@25
-- pribess/tap/usagekit
 
 AI friends:
 
 - chatgpt codex ([`ln -s /Applications/{ChatGPT,Codex}.app`](https://github.com/openai/codex/issues/32202))
 - claude claude-code@latest
 - t3-code rex-app
+- codexbar
 
 ### App Store
 - WireGuard
